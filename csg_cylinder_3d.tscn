@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dfoj1q8qjybfd"]
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" unique_id=100914294]
+use_collision = true
+flip_faces = true
+radius = 9.56
+height = 47.61
+sides = 16

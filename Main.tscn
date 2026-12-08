@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://c5go2elu8ngdo"]
+
+[ext_resource type="PackedScene" uid="uid://c5nk41trpcibc" path="res://Player.tscn" id="1_glv2v"]
+[ext_resource type="Script" uid="uid://r1pg3gqcc86q" path="res://World.gd" id="2_uu6xs"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_oxpcy"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_tv0n5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tv0n5"]
+
+[node name="Node" type="Node" unique_id=796178286]
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=379537336]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.9566383, 1.076294, 0)
+mesh = SubResource("BoxMesh_oxpcy")
+
+[node name="CharacterBody3D" parent="." unique_id=635700303 instance=ExtResource("1_glv2v")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6262436, 24.286144, 0)
+motion_mode = 1
+
+[node name="CharacterBody3D2" type="CharacterBody3D" parent="." unique_id=827358754]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.945715, 0)
+script = ExtResource("2_uu6xs")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="CharacterBody3D2" unique_id=1438035172]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 12.155676, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D2" unique_id=1614695214]
+transform = Transform3D(15, 0, 0, 0, 15, 0, 0, 0, 15, 0, 0, 0)
+mesh = SubResource("PlaneMesh_tv0n5")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D2" unique_id=1504142757]
+transform = Transform3D(30, 0, 0, 0, 0.1, 0, 0, 0, 30, 0, 0, 0)
+shape = SubResource("BoxShape3D_tv0n5")
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="CharacterBody3D2" unique_id=773464310]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 38.24057, 0)
+use_collision = true
+flip_faces = true
+radius = 9.56
+height = 47.61
+sides = 16
