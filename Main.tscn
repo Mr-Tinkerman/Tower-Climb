@@ -18,7 +18,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.9566383, 1.076294, 0)
 mesh = SubResource("BoxMesh_oxpcy")
 
 [node name="CharacterBody3D" parent="." unique_id=635700303 instance=ExtResource("1_glv2v")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6262436, 24.286144, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.024694681, 19.309212, -8.857792)
 motion_mode = 1
 
 [node name="CharacterBody3D2" type="CharacterBody3D" parent="." unique_id=827358754]
@@ -26,7 +26,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.945715, 0)
 script = ExtResource("2_uu6xs")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="CharacterBody3D2" unique_id=1438035172]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 12.155676, 0)
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 52.015007, 0)
+shadow_enabled = true
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D2" unique_id=1614695214]
 transform = Transform3D(15, 0, 0, 0, 15, 0, 0, 0, 15, 0, 0, 0)
@@ -37,3 +38,5 @@ shape = SubResource("BoxShape3D_tv0n5")
 
 [node name="CSGCylinder3D" parent="CharacterBody3D2" unique_id=100914294 instance=ExtResource("3_r0du0")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 38.24057, 0)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=71399275]
