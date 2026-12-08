@@ -9,6 +9,7 @@
 [sub_resource type="PlaneMesh" id="PlaneMesh_tv0n5"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_tv0n5"]
+size = Vector3(30, 0.1, 30)
 
 [node name="Node" type="Node" unique_id=796178286]
 
@@ -32,7 +33,6 @@ transform = Transform3D(15, 0, 0, 0, 15, 0, 0, 0, 15, 0, 0, 0)
 mesh = SubResource("PlaneMesh_tv0n5")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D2" unique_id=1504142757]
-transform = Transform3D(30, 0, 0, 0, 0.1, 0, 0, 0, 30, 0, 0, 0)
 shape = SubResource("BoxShape3D_tv0n5")
 
 [node name="CSGCylinder3D" parent="CharacterBody3D2" unique_id=100914294 instance=ExtResource("3_r0du0")]
