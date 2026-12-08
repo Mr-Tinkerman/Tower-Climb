@@ -1,6 +1,6 @@
 extends CharacterBody3D
 
-@onready var ray_cast_3d: RayCast3D = $RayCast3D
+@onready var ray_cast_3d: ShapeCast3D = $ShapeCast3D
 
 
 const SPEED = 5.0

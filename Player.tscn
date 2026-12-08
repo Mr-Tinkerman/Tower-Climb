@@ -6,6 +6,9 @@
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_oxpcy"]
 
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_xhfnw"]
+radius = 0.45
+
 [node name="CharacterBody3D" type="CharacterBody3D" unique_id=635700303]
 physics_interpolation_mode = 2
 script = ExtResource("1_xhfnw")
@@ -19,5 +22,6 @@ shape = SubResource("CapsuleShape3D_oxpcy")
 [node name="Camera3D" type="Camera3D" parent="." unique_id=249440255]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48121226, 0)
 
-[node name="RayCast3D" type="RayCast3D" parent="." unique_id=1524641715]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.27601865, 0)
+[node name="ShapeCast3D" type="ShapeCast3D" parent="." unique_id=2075764468]
+shape = SubResource("CylinderShape3D_xhfnw")
+target_position = Vector3(0, 0.119, 0)
