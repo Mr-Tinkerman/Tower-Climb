@@ -1,8 +1,19 @@
 [gd_scene format=3 uid="uid://dfoj1q8qjybfd"]
 
+[sub_resource type="Animation" id="Animation_pn2aw"]
+resource_name = "tutorial"
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6u34o"]
+_data = {
+&"tutorial": SubResource("Animation_pn2aw")
+}
+
 [node name="CSGCylinder3D" type="CSGCylinder3D" unique_id=100914294]
 use_collision = true
 flip_faces = true
 radius = 9.56
 height = 47.61
 sides = 16
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=263389404]
+libraries/ = SubResource("AnimationLibrary_6u34o")

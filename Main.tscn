@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://c5nk41trpcibc" path="res://Player.tscn" id="1_glv2v"]
 [ext_resource type="Script" uid="uid://r1pg3gqcc86q" path="res://World.gd" id="2_uu6xs"]
+[ext_resource type="PackedScene" uid="uid://dfoj1q8qjybfd" path="res://csg_cylinder_3d.tscn" id="3_r0du0"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_oxpcy"]
 
@@ -34,10 +35,5 @@ mesh = SubResource("PlaneMesh_tv0n5")
 transform = Transform3D(30, 0, 0, 0, 0.1, 0, 0, 0, 30, 0, 0, 0)
 shape = SubResource("BoxShape3D_tv0n5")
 
-[node name="CSGCylinder3D" type="CSGCylinder3D" parent="CharacterBody3D2" unique_id=773464310]
+[node name="CSGCylinder3D" parent="CharacterBody3D2" unique_id=100914294 instance=ExtResource("3_r0du0")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 38.24057, 0)
-use_collision = true
-flip_faces = true
-radius = 9.56
-height = 47.61
-sides = 16
