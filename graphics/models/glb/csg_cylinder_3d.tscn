@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://dfoj1q8qjybfd"]
 
-[ext_resource type="Shader" uid="uid://csn6otnha0p3j" path="res://csg_cylinder_3d.gdshader" id="1_6u34o"]
-[ext_resource type="PackedScene" uid="uid://cehb2u3fvsm24" path="res://tube.glb" id="2_tmvii"]
-[ext_resource type="PackedScene" uid="uid://82r45p382cff" path="res://barrel.glb" id="3_v5chy"]
+[ext_resource type="Shader" uid="uid://byd55yn0bx88p" path="res://graphics/shaders/csg_cylinder_3d.gdshader" id="1_6u34o"]
+[ext_resource type="PackedScene" uid="uid://23rb02fs02ij" path="res://graphics/models/glb/tube.glb" id="2_tmvii"]
+[ext_resource type="PackedScene" uid="uid://56w4x6ks286f" path="res://graphics/models/glb/barrel.glb" id="3_v5chy"]
 
 [sub_resource type="Animation" id="Animation_sxc5h"]
 length = 0.001

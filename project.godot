@@ -11,9 +11,9 @@ config_version=5
 [application]
 
 config/name="Tower Climb"
-run/main_scene="res://Main.tscn"
+run/main_scene="uid://c5go2elu8ngdo"
 config/features=PackedStringArray("4.7", "Forward Plus")
-config/icon="res://icon.svg"
+config/icon="res://graphics/textures/svg/icon.svg"
 
 [autoload]
 

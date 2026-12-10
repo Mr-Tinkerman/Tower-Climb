@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://cehb2u3fvsm24"
-path="res://.godot/imported/tube.glb-76d57394c6f5b1b87f80c9a135bf587f.scn"
+uid="uid://56w4x6ks286f"
+path="res://.godot/imported/barrel.glb-f6347769fa43eccb524f2133a85465ea.scn"
 
 [deps]
 
-source_file="res://tube.glb"
-dest_files=["res://.godot/imported/tube.glb-76d57394c6f5b1b87f80c9a135bf587f.scn"]
+source_file="res://graphics/models/glb/barrel.glb"
+dest_files=["res://.godot/imported/barrel.glb-f6347769fa43eccb524f2133a85465ea.scn"]
 
 [params]
 
